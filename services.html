@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | SUGO</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo"><h2 class="logo-text">SUGO</h2></a>
+
+      <ul class="nav-menu">
+        <button id="menu-close-button" class="fas fa-times" aria-label="Close menu"></button>
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Menu</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button id="theme-toggle" class="fas fa-moon" aria-label="Toggle dark mode" aria-pressed="false"></button>
+      <button id="menu-open-button" class="fas fa-bars" aria-label="Open menu"></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-section" style="padding-top:140px;">
+      <h2 class="section-title">Our Menu</h2>
+
+      <!-- Filter buttons (JS do i përdorë) -->
+      <div class="section-content" style="text-align:center; margin-bottom:30px;">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="rolls">Rolls</button>
+        <button class="filter-btn" data-filter="nigiri">Nigiri</button>
+        <button class="filter-btn" data-filter="bowls">Bowls</button>
+      </div>
+
+      <div class="section-content">
+        <ul class="menu-list">
+          <!-- Cards: class service-card + data-category -->
+          <li class="menu-item service-card" data-category="rolls">
+            <img src="images/sar.png.jpg" alt="Salmon avocado roll" class="menu-image" />
+            <div class="menu-details">
+              <h3 class="name">Salmon Avocado Roll</h3>
+              <p class="text">Salmon, avocado, cucumber, sesame.</p>
+            </div>
+          </li>
+
+          <li class="menu-item service-card" data-category="rolls">
+            <img src="images/spicytunaroll.jpg" alt="Spicy tuna roll" class="menu-image" />
+            <div class="menu-details">
+              <h3 class="name">Spicy Tuna Roll</h3>
+              <p class="text">Tuna, spicy mayo, cucumber.</p>
+            </div>
+          </li>
+
+          <li class="menu-item service-card" data-category="nigiri">
+            <img src="images/Salmon-Nigiri-Featured-Image.jpg" alt="Salmon nigiri" class="menu-image" />
+            <div class="menu-details">
+              <h3 class="name">Salmon Nigiri</h3>
+              <p class="text">Classic nigiri, clean taste.</p>
+            </div>
+          </li>
+
+          <li class="menu-item service-card" data-category="nigiri">
+            <img src="images/nigiri-with-shrimp-thumb.webp" alt="Shrimp nigiri" class="menu-image" />
+            <div class="menu-details">
+              <h3 class="name">Shrimp Nigiri</h3>
+              <p class="text">Sweet shrimp, rice, soy.</p>
+            </div>
+          </li>
+
+          <li class="menu-item service-card" data-category="bowls">
+            <img src="images/SalmonPoke_Resized.jpg" alt="Poke bowl" class="menu-image" />
+            <div class="menu-details">
+              <h3 class="name">SUGO Poke Bowl</h3>
+              <p class="text">Rice, salmon, edamame, mango.</p>
+            </div>
+          </li>
+
+          <li class="menu-item service-card" data-category="bowls">
+            <img src="images/teriyaki-chicken.webp" alt="Chicken teriyaki bowl" class="menu-image" />
+            <div class="menu-details">
+              <h3 class="name">Teriyaki Bowl</h3>
+              <p class="text">Chicken, rice, veggies, teriyaki.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-section">
+    <div class="section-content">
+      <p class="copyright-text">© 2026 SUGO</p>
+      <div class="social-link-list">
+        <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+      <p class="policy-text">
+        <a href="#" class="policy-link">Privacy policy</a>
+        <span class="separator">•</span>
+        <a href="#" class="policy-link">Refund policy</a>
+      </p>
+    </div>
+  </footer>
+<button id="backToTop">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | SUGO</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo"><h2 class="logo-text">SUGO</h2></a>
+
+      <ul class="nav-menu">
+       <button id="menu-close-button" class="fas fa-times" aria-label="Close menu"></button>
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Menu</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button id="theme-toggle" class="fas fa-moon" aria-label="Toggle dark mode" aria-pressed="false"></button>
+      <button id="menu-open-button" class="fas fa-bars" aria-label="Open menu"></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-section" style="padding-top:140px;">
+      <div class="section-content">
+        <div class="about-image-wrapper">
+          <img src="images/logo.png" alt="SUGO restaurant vibe" class="about-image" />
+        </div>
+
+        <div class="about-details">
+          <h2 class="section-title">Our Story</h2>
+          <p class="text">
+            SUGO started with one idea: bring premium sushi to Blloku with a modern, clean, and welcoming vibe.
+            We focus on fresh ingredients, simple flavors, and a menu that fits both quick lunches and late-night dinners.
+          </p>
+
+          <div class="social-link-list">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission / Vision / Values -->
+    <section class="menu-section">
+      <h2 class="section-title">Mission • Vision • Values</h2>
+
+      <div class="section-content">
+        <ul class="menu-list" style="gap:30px;">
+          <li class="menu-item" style="width: calc(100%/3 - 30px);">
+            <h3 class="name">Mission</h3>
+            <p class="text">Serve fresh, premium sushi with fast, friendly service — every day.</p>
+          </li>
+
+          <li class="menu-item" style="width: calc(100%/3 - 30px);">
+            <h3 class="name">Vision</h3>
+            <p class="text">Become the go-to sushi spot in Tirana for quality and vibe.</p>
+          </li>
+
+          <li class="menu-item" style="width: calc(100%/3 - 30px);">
+            <h3 class="name">Values</h3>
+            <p class="text">Freshness • Clean taste • Respect • Consistency • Style</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="testimonials-section">
+      <h2 class="section-title">Team</h2>
+      <div class="section-content">
+        <ul class="menu-list" style="gap:30px;">
+          <li class="menu-item" style="width: calc(100%/3 - 30px); background:#fff; color:#252525; padding:20px; border-radius:8px;">
+            <h3 class="name">Greis Karandrea</h3>
+            <p class="text"> JavaScript — interactions + validation.</p>
+          </li>
+          <li class="menu-item" style="width: calc(100%/3 - 30px); background:#fff; color:#252525; padding:20px; border-radius:8px;">
+            <h3 class="name">Gresa Pojani</h3>
+            <p class="text">CSS & Design — responsive + style.</p>
+          </li>
+          <li class="menu-item" style="width: calc(100%/3 - 30px); background:#fff; color:#252525; padding:20px; border-radius:8px;">
+            <h3 class="name">Emili Saracini</h3>
+            <p class="text">Frontend Lead — pages + layout.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-section">
+    <div class="section-content">
+      <p class="copyright-text">© 2026 SUGO</p>
+      <div class="social-link-list">
+        <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+      <p class="policy-text">
+        <a href="#" class="policy-link">Privacy policy</a>
+        <span class="separator">•</span>
+        <a href="#" class="policy-link">Refund policy</a>
+      </p>
+    </div>
+  </footer>
+  <button id="backToTop">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

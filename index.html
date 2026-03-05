@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUGO | Sushi Restaurant</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="nav-logo" aria-label="Go to home">
+        <h2 class="logo-text">SUGO</h2>
+      </a>
+
+      <ul class="nav-menu">
+        <button id="menu-close-button" class="fas fa-times" aria-label="Close menu"></button>
+
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Menu</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Dark mode toggle (JS do e lidhë më pas) -->
+      <button id="theme-toggle" class="fas fa-moon" aria-label="Toggle dark mode" aria-pressed="false"></button>
+
+      <button id="menu-open-button" class="fas fa-bars" aria-label="Open menu"></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="section-content">
+        <div class="hero-details">
+          <h2 class="title">SUGO</h2>
+          <h3 class="subtitle">Fresh rolls. Fine vibes. In the heart of Blloku.</h3>
+          <p class="description">
+            Premium sushi crafted daily — perfect for lunch, date night, or takeaway.
+          </p>
+
+          <div class="buttons">
+            <a href="services.html" class="button order-now">See Menu</a>
+            <a href="contact.html" class="button contact-us">Reserve / Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <!-- ndrysho foton kur të kesh -->
+          <img src="images/logo.PNG" alt="Sushi platter" class="hero-image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Pse SUGO? (3 karta) -->
+    <section class="about-section">
+      <div class="section-content">
+        <div class="about-details">
+          <h2 class="section-title">Why SUGO</h2>
+          <p class="text">
+            We mix Japanese precision with modern Tirana energy — fast, fresh and aesthetic.
+          </p>
+
+          <ul class="menu-list" style="gap:30px; justify-content:center;">
+            <li class="menu-item" style="width: calc(100%/3 - 30px);">
+              <i class="fa-solid fa-fish" style="font-size:40px; margin-bottom:12px;"></i>
+              <h3 class="name">Fresh Daily</h3>
+              <p class="text">Ingredients delivered daily for maximum quality.</p>
+            </li>
+            <li class="menu-item" style="width: calc(100%/3 - 30px);">
+              <i class="fa-solid fa-utensils" style="font-size:40px; margin-bottom:12px;"></i>
+              <h3 class="name">Chef Crafted</h3>
+              <p class="text">Every roll is balanced, clean, and beautifully plated.</p>
+            </li>
+            <li class="menu-item" style="width: calc(100%/3 - 30px);">
+              <i class="fa-solid fa-bolt" style="font-size:40px; margin-bottom:12px;"></i>
+              <h3 class="name">Fast & Easy</h3>
+              <p class="text">Quick lunch sets + takeaway and delivery options.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (pa slider, thjesht cards) -->
+    <section class="testimonials-section">
+      <h2 class="section-title">Testimonials</h2>
+      <div class="section-content">
+        <ul class="menu-list" style="gap:30px;">
+          <li class="menu-item" style="width: calc(100%/3 - 30px); background:#fff; color:#252525; padding:20px; border-radius:8px;">
+            <h3 class="name">Elira K.</h3>
+            <p class="text">“Best sushi vibe in Blloku — super fresh and fast.”</p>
+          </li>
+          <li class="menu-item" style="width: calc(100%/3 - 30px); background:#fff; color:#252525; padding:20px; border-radius:8px;">
+            <h3 class="name">Ardit M.</h3>
+            <p class="text">“The salmon nigiri is insane. Clean flavors, great service.”</p>
+          </li>
+          <li class="menu-item" style="width: calc(100%/3 - 30px); background:#fff; color:#252525; padding:20px; border-radius:8px;">
+            <h3 class="name">Sara B.</h3>
+            <p class="text">“Perfect for date night. The plating is so aesthetic.”</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-section">
+    <div class="section-content">
+      <p class="copyright-text">© 2026 SUGO</p>
+
+      <div class="social-link-list">
+        <a href="#" class="social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+
+      <p class="policy-text">
+        <a href="#" class="policy-link">Privacy policy</a>
+        <span class="separator">•</span>
+        <a href="#" class="policy-link">Refund policy</a>
+      </p>
+    </div>
+  </footer>
+<button id="backToTop">↑</button>
+  <script src="js/main.js">
+  </script>
+</body>
+</html>
