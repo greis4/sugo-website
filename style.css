@@ -725,3 +725,46 @@ z-index:1000;
 #backToTop:hover{
 background:#c1121f;
 }
+section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* CONTACT LABELS */
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+/* SUCCESS MESSAGE */
+.success-message {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #1b8a3b;
+  font-weight: 600;
+}
+
+/* REVEAL ANIMATION FOR SECTIONS */
+section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
